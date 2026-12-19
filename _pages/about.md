@@ -24,7 +24,7 @@ My research interests lie in Reinforcement Learning, Large Language Models (LLMs
 📝 Publications
 ======
 
-* **Shouli Wang**, Yanfeng Jia, Zhihao Ou, Zitao Su, Ruize He, Haotong Xie, Hao Peng, Juanzi Li, Xiaozhi Wang. CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL. *ICLR 2027 (Accepted)*. [OpenReview](https://openreview.net/forum?id=xggDEhWFpH).
+* **Shouli Wang**, Yanfeng Jia, Zhihao Ou, Zitao Su, Ruize He, Haotong Xie, Hao Peng, Juanzi Li, Xiaozhi Wang. CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL. *ICLR 2027*. [OpenReview](https://openreview.net/forum?id=xggDEhWFpH).
 
 * Tianyu Yu†\*, Bo Ji†, **Shouli Wang†**, Shu Yao†, Zefan Wang†, Kaidong Zhang, Ganqu Cui, Lifan Yuan, Ning Ding, Yuan Yao, Zhiyuan Liu, Maosong Sun, Tat-Seng Chua. RLPR: Extrapolating RLVR to general domains without verifiers. *TMLR*, 24 Nov 2026. [OpenReview](https://openreview.net/forum?id=p7QC2F4duc), [GitHub 170+ star](https://github.com/OpenBMB/RLPR), [arXiv](https://arxiv.org/abs/2506.18254).
 
