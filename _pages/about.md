@@ -26,7 +26,7 @@ My research interests lie in Reinforcement Learning, Large Language Models (LLMs
 
 * **Shouli Wang**, Yanfeng Jia, Zhihao Ou, Zitao Su, Ruize He, Haotong Xie, Hao Peng, Juanzi Li, Xiaozhi Wang. CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL. *ICLR 2027*. [OpenReview](https://openreview.net/forum?id=xggDEhWFpH).
 
-* Tianyu Yu†\*, Bo Ji†, **Shouli Wang†**, Shu Yao†, Zefan Wang†, Kaidong Zhang, Ganqu Cui, Lifan Yuan, Ning Ding, Yuan Yao, Zhiyuan Liu, Maosong Sun, Tat-Seng Chua. RLPR: Extrapolating RLVR to general domains without verifiers. *TMLR*, 24 Nov 2026. [OpenReview](https://openreview.net/forum?id=p7QC2F4duc), [GitHub 170+ star](https://github.com/OpenBMB/RLPR), [arXiv](https://arxiv.org/abs/2506.18254).
+* Tianyu Yu†\*, Bo Ji†, **Shouli Wang†**, Shu Yao†, Zefan Wang†, Kaidong Zhang, Ganqu Cui, Lifan Yuan, Ning Ding, Yuan Yao, Zhiyuan Liu, Maosong Sun, Tat-Seng Chua. RLPR: Extrapolating RLVR to general domains without verifiers. *TMLR*, 24 Nov 2026. [OpenReview](https://openreview.net/forum?id=p7QC2F4duc), [GitHub 200+ star](https://github.com/OpenBMB/RLPR), [arXiv](https://arxiv.org/abs/2506.18254).
 
 * Brian S. Lin\*, Jiaxin Yuan\*, Zihan Zhou\*, **Shouli Wang\***, Shuo Wang, Cunliang Kong, Qi Shi, Yuxuan Li, Liner Yang, Zhiyuan Liu, Maosong Sun. On LLM-Based Scientific Inductive Reasoning Beyond Equations. *EMNLP 2025*
 
