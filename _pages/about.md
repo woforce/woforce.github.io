@@ -35,8 +35,8 @@ My research interests lie in Reinforcement Learning, Large Language Models (LLMs
 
 * **Tsinghua University** 2026.09 - 2028.06 (Expected)
   
-  *M.Sc. in Computer Engineering. Advised by Prof. Xiaozhi Wang*
+  *M.Sc. in Computer Engineering. Advised by [Assistant Professor Xiaozhi Wang](https://bakser.github.io/)*
 
 * **Harbin Institute of Technology** 2022.08 - 2026.06
   
-  *B.Eng. in Internet of Things. Advised by Prof. Yi Guan*
+  *B.Eng. in Internet of Things. Advised by [Associate Professor Zhiyu Liang](https://homepage.hit.edu.cn/liangzhiyu)*
